@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.main-first {
+    display: flex;
+    background-color: black;
+}
+
+.first-nav li {
+    display: inline-block;
+    margin: 10px;
+    color: white;
+}
+
+.li-1 {
+
+    padding-left: 150px;
+
+}
+
+.img-sec {
+    display: flex;
+    align-items: center;
+
+}
+
+.img-sec img {
+
+    width: 200px;
+    padding: 20px 150px;
+
+}
+
+.nav-item li {
+
+    display: inline;
+    padding: 15px;
+    color: rgb(92, 89, 89);
+    font-size: 20px;
+    font-weight: 400px;
+    padding-top: 25px;
+}
+
+.nav-item li span {
+    color: rgb(82, 143, 167);
+}
+
+.border-div li span {
+    color: rgb(29, 123, 123);
+}
+
+.border-div li {
+    list-style: none;
+    border-top: solid rgb(199, 197, 197);
+    font-size: 20px;
+    border-bottom: solid rgb(13, 151, 151);
+    align-items: center;
+    padding: 30px;
+}
+
+.grey-div {
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(102, 100, 100);
+    width: 35%;
+    padding: 20px;
+
+}
+
+.grey-div li {
+    color: white;
+    list-style: none;
+
+}
+
+
+.label-sec {
+
+    text-align: center;
+
+
+
+}
+
+.label-sec input {
+    border-color: rgb(207, 201, 201);
+    width: 15%;
+    text-align: start;
+    margin: 20px 70px 20px 20px;
+    border-radius: 4px;
+    padding: 10px;
+
+}
+
+.label-sec label {
+
+    padding: 0px 80px 10px 0px;
+
+
+}
+
+.content-sec {
+
+
+    margin-bottom: 180px;
+
+
+}
+
+.label-sec button {
+    border-radius: 5px;
+    width: 13%;
+    padding: 15px;
+    background-color: rgb(237, 47, 47);
+    border: none;
+    color: white;
+    font-size: 18px;
+    margin: 20px 0px 40px;
+}
+
+.label-sec p {
+    color: rgb(237, 47, 47);
+}
+
+.bottom-div {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0px 100px 0px;
+}
+
+.bottom-div p {
+
+    color: rgb(68, 65, 65);
+    font-size: 20px;
+
+
+}
+
+.bottom-div button {
+    padding: 15px;
+    width: 13%;
+    margin-left: 20px;
+    background-color: rgb(141, 192, 213);
+    border-radius: 5px;
+    color: white;
+    border-color: rgb(141, 192, 213);
+    font-size: 17px;
+}
+
+.footer {
+: rgb(73, 71, 71);
+    height: 150px;
+    border-top: 50px,rgb(13, 141, 141);
+
+}
+.foot-img{
+
+display: flex;
+
+
+}
+.bot-li{
+display: flex;
+
+
+
+}
+
+
+
+.bot-li li {
+
+    color: white;
+    font-weight: 50px;
+
+
+}

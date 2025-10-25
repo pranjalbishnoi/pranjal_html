@@ -1,0 +1,19 @@
+.dropdown{
+display: inline-block;
+position: relative;
+}
+.content{
+background-color: rgb(212, 56, 56);
+position:absolute;
+display: none;
+z-index: 999;
+}
+.content a {
+    padding: 10px 15px;
+display: block;
+color: rgb(71, 13, 163);
+text-decoration:none;
+}
+.dropdown:hover .content { 
+  display: block;
+ } 

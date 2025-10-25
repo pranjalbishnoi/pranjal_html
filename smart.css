@@ -1,0 +1,18 @@
+.tool{
+
+width: 101px;
+height: 100px;
+background-color: aquamarine;
+    animation-name: example;
+    animation-duration: 5s;
+}
+@keyframes example {
+
+50%{
+background-color: aqua;
+}
+25%{
+background-color: blueviolet;
+}
+50%  {background-color:blue; left:200px; top:200px;}
+}

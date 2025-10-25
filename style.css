@@ -1,0 +1,100 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: auto;
+    display: flex;
+    width: 100%;
+}
+
+.header {
+    width: 100%;
+    background-color: #000;
+    padding: 20px 0px;
+}
+
+.header img {
+    width: 139px;
+}
+
+.logo-sec {
+    width: 20%;
+}
+
+.nav-sec {
+    width: 60%;
+    display: flex;
+    align-items: center;
+}
+
+.nav-sec ul li {
+    list-style: none;
+}
+
+.nav-sec ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+}
+
+.button-sec {
+    width: 20%;
+    align-items: center;
+    display: flex;
+    justify-content: end;
+}
+
+.button-sec .login {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+}
+
+.button-sec .signup {
+    background-color: #EAFD64;
+    padding: 10px 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
+
+.banner-sec{
+    width: 100%;
+    background-color: #000;
+    padding: 100px 0px;
+}
+
+.banner-sec h1{
+    color: #f5f5f5;
+    font-size: 48px;
+}
+
+.container-banner{
+    display: flex;
+    max-width: 1440px;
+    width: 100%;
+    margin: auto;
+    flex-direction: column;
+    align-items: center;
+}
+.banner-sec h1 span{
+    color: #EAFD64;
+}
+
+.banner-sec input{
+   width: 500px;
+   padding: 15px;
+   background-color: #f5f5f553;
+   border: 1px solid #989797;
+   margin: 60px 0px 100px 0px;
+}
+
+.banner-sec img{
+    max-width: 900px;
+}

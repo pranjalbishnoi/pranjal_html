@@ -1,0 +1,18 @@
+.tooltip{
+cursor: pointer;
+display: inline-block;
+position: relative;
+}
+.content{
+color: azure;
+background-color: aqua;
+display: block;
+
+position: absolute;
+z-index: 999;
+}
+.tooltip:hover.content{
+
+visibility: visible;
+
+}

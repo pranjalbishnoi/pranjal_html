@@ -1,0 +1,13 @@
+div{
+
+border: 20px;background-color: aqua;
+width: 50%;
+outline-offset: 200px red;
+
+}
+div p{
+
+outline-offset: 200px red;
+     word-break: keep-all;
+     background-clip: content-box;
+}
